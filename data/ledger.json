@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": null,
+  "totals": {
+    "inReserves": "0",
+    "paidToHolders": "0",
+    "boughtBack": "0",
+    "tokensBurned": "0",
+    "snipersPaid": "0",
+    "snipersTaxed": 0,
+    "biggestToll": "0",
+    "entries": 0
+  },
+  "entries": []
+}

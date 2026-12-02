@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="lg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4ffe0"/>
+      <stop offset="1" stop-color="#b4f22a"/>
+    </linearGradient>
+  </defs>
+  <!-- A "D" that holds on the left and breaks apart on the right -->
+  <path fill="url(#lg)" fill-rule="evenodd" d="M4 4h15c3.2 0 6.1.9 8.5 2.5l-4.2 6.1A8.6 8.6 0 0 0 19 11.5h-7.5v17H19c1.600 0 3-.4 4.300-1.100l4.200 6.100C25.100 35.100 22.200 36 19 36H4z"/>
+  <!-- the bowl, coming apart: each piece smaller and further out -->
+  <path fill="url(#lg)" d="M26.2 13.2l6-1.5 1.5 6-6 1.5zM28.5 22.3h5.2v5.2h-5.2zM35.2 18.2l3.3.8-.8 3.3-3.3-.8zM34.6 29.4h2.800v2.800h-2.800zM33.400 7.200h2.200v2.200h-2.2z"/>
+</svg>

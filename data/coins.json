@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "updated": null,
+  "reserveWallet": null,
+  "unclaimedLamports": "0",
+  "owedLamports": "0",
+  "nextPayoutAt": null,
+  "coins": []
+}

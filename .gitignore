@@ -1,0 +1,10 @@
+.env
+*.env
+!.env.example
+node_modules/
+keeper/node_modules/
+data/*.tmp
+*.keypair.json
+test-results/
+playwright-report/
+.DS_Store
